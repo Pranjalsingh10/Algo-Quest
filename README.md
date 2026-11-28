@@ -32,6 +32,7 @@
 | [0238-product-of-array-except-self](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0496-next-greater-element-i) |
 | [0704-binary-search](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0724-find-pivot-index) |
@@ -119,6 +120,7 @@
 | [0148-sort-list](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0148-sort-list) |
 | [0229-majority-element-ii](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0347-top-k-frequent-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 ## Hash Table
@@ -131,6 +133,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0160-intersection-of-two-linked-lists) |
 | [0229-majority-element-ii](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0496-next-greater-element-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/3483-unique-3-digit-even-numbers) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -187,6 +190,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0148-sort-list) |
+| [0347-top-k-frequent-elements](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0347-top-k-frequent-elements) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0918-maximum-sum-circular-subarray) |
 ## Queue
 |  |
@@ -202,6 +206,7 @@
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0229-majority-element-ii) |
+| [0347-top-k-frequent-elements](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0347-top-k-frequent-elements) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -364,4 +369,16 @@
 |  |
 | ------- |
 | [0077-combinations](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0077-combinations) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Pranjalsingh10/Algo-Quest/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
